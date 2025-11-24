@@ -1,0 +1,21 @@
+[project]
+name = "ws2-tools"
+version = "0.1.0"
+description = "Tools for assisting in ws2 model development with streamlit GUI"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "dataframe-image",
+    "fpdf2",
+    "ipykernel",
+    "matplotlib",
+    "numpy",
+    "pandas",
+    "plotly",
+    "scikit-learn",
+    "scipy",
+    "seaborn",
+    "verstack",
+    "click",
+    "streamlit",
+]

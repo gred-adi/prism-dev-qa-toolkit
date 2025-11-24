@@ -1,0 +1,5 @@
+[server]
+maxUploadSize = 512
+
+[client]
+showSidebarNavigation = false
